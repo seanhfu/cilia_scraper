@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "cilia_scraper"
+abstract: "Search PubMed for primary-cilia literature and export it to Excel, with optional LLM annotations."
+type: software
+authors:
+  - family-names: Fu
+    given-names: Sean H.
+license: MIT
+repository-code: "https://github.com/seanhfu/cilia_scraper"
+preferred-citation:
+  type: article
+  title: "Use of Small-Molecule Inhibitors of CILK1 and AURKA as Cilia-Promoting Drugs to Decelerate Medulloblastoma Cell Replication"
+  authors:
+    - family-names: Fu
+      given-names: Sean H.
+    - family-names: Park
+      given-names: Chelsea
+    - family-names: Shah
+      given-names: Niyathi A.
+    - family-names: Limerick
+      given-names: Ana
+    - family-names: Powers
+      given-names: Ethan W.
+    - family-names: Mann
+      given-names: Cassidy B.
+    - family-names: Hyun
+      given-names: Emily M.
+    - family-names: Zhang
+      given-names: Ying
+    - family-names: Brautigan
+      given-names: David L.
+      orcid: "https://orcid.org/0000-0003-1687-5250"
+    - family-names: Hao
+      given-names: Sijie
+      orcid: "https://orcid.org/0000-0002-0303-2492"
+    - family-names: Abounader
+      given-names: Roger
+    - family-names: Fu
+      given-names: Zheng
+      orcid: "https://orcid.org/0000-0003-1238-6695"
+  journal: "Biomedicines"
+  year: 2026
+  month: 1
+  volume: 14
+  issue: 2
+  start: 265
+  doi: "10.3390/biomedicines14020265"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938322/"
