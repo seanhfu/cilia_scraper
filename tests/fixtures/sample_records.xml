@@ -1,0 +1,127 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticle, 1st January 2025//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_250101.dtd">
+<PubmedArticleSet>
+<!-- Article 1: full record, structured abstract, Print-Electronic, email + ORCID -->
+<PubmedArticle>
+  <MedlineCitation Status="MEDLINE" Owner="NLM">
+    <PMID Version="1">39000001</PMID>
+    <Article PubModel="Print-Electronic">
+      <Journal>
+        <JournalIssue CitedMedium="Internet">
+          <Volume>26</Volume>
+          <Issue>3</Issue>
+          <PubDate><Year>2024</Year><Month>Mar</Month><Day>05</Day></PubDate>
+        </JournalIssue>
+        <Title>Nature cell biology</Title>
+        <ISOAbbreviation>Nat Cell Biol</ISOAbbreviation>
+      </Journal>
+      <ArticleTitle>[<i>IFT88</i> is required for ciliogenesis in mouse fibroblasts.]</ArticleTitle>
+      <Pagination><MedlinePgn>123-130</MedlinePgn></Pagination>
+      <ELocationID EIdType="doi" ValidYN="Y">10.1038/s41556-024-0001-x</ELocationID>
+      <Abstract>
+        <AbstractText Label="Background">Primary cilia are antenna-like organelles.</AbstractText>
+        <AbstractText Label="Results">Loss of <i>IFT88</i> abolished cilia assembly in Bardet-Biedl patient cells.</AbstractText>
+      </Abstract>
+      <AuthorList CompleteYN="Y">
+        <Author ValidYN="Y">
+          <LastName>Smith</LastName><ForeName>Jane A</ForeName><Initials>JA</Initials>
+          <Identifier Source="ORCID">0000-0001-2345-6789</Identifier>
+          <AffiliationInfo><Affiliation>Dept of Biology, Example University, CA, USA.</Affiliation></AffiliationInfo>
+        </Author>
+        <Author ValidYN="Y">
+          <LastName>Doe</LastName><ForeName>John</ForeName><Initials>J</Initials><Suffix>Jr</Suffix>
+          <Identifier Source="ORCID">http://orcid.org/0000-0002-0000-0000</Identifier>
+          <AffiliationInfo><Affiliation>Cilia Institute, Boston, MA, USA. John.Doe@example.edu.</Affiliation></AffiliationInfo>
+          <AffiliationInfo><Affiliation>Second Lab, Somewhere.</Affiliation></AffiliationInfo>
+        </Author>
+      </AuthorList>
+      <Language>eng</Language>
+      <GrantList CompleteYN="Y">
+        <Grant><GrantID>R01 GM000001</GrantID><Acronym>GM</Acronym><Agency>NIGMS NIH HHS</Agency><Country>United States</Country></Grant>
+      </GrantList>
+      <PublicationTypeList>
+        <PublicationType UI="D016428">Journal Article</PublicationType>
+      </PublicationTypeList>
+      <ArticleDate DateType="Electronic"><Year>2024</Year><Month>02</Month><Day>01</Day></ArticleDate>
+    </Article>
+    <MeshHeadingList>
+      <MeshHeading><DescriptorName UI="D000818">Animals</DescriptorName></MeshHeading>
+      <MeshHeading><DescriptorName UI="D051379">Mice</DescriptorName></MeshHeading>
+      <MeshHeading>
+        <DescriptorName UI="D002923" MajorTopicYN="Y">Cilia</DescriptorName>
+        <QualifierName UI="Q000378" MajorTopicYN="N">metabolism</QualifierName>
+        <QualifierName UI="Q000502" MajorTopicYN="Y">physiology</QualifierName>
+      </MeshHeading>
+    </MeshHeadingList>
+    <KeywordList Owner="NOTNLM"><Keyword>ciliogenesis</Keyword><Keyword>IFT</Keyword></KeywordList>
+    <CoiStatement>The authors declare no competing interests.</CoiStatement>
+  </MedlineCitation>
+  <PubmedData>
+    <ArticleIdList>
+      <ArticleId IdType="pubmed">39000001</ArticleId>
+      <ArticleId IdType="doi">10.1038/s41556-024-0001-x</ArticleId>
+      <ArticleId IdType="pmc">PMC11000001</ArticleId>
+    </ArticleIdList>
+    <ReferenceList>
+      <Reference><Citation>Some cited paper.</Citation>
+        <ArticleIdList><ArticleId IdType="doi">10.9999/cited-paper</ArticleId></ArticleIdList>
+      </Reference>
+    </ReferenceList>
+  </PubmedData>
+</PubmedArticle>
+
+<!-- Article 2: collective author, author without affiliation, no DOI, no abstract, MedlineDate, eCollection -->
+<PubmedArticle>
+  <MedlineCitation Status="PubMed-not-MEDLINE" Owner="NLM">
+    <PMID Version="1">39000002</PMID>
+    <Article PubModel="Electronic-eCollection">
+      <Journal>
+        <JournalIssue CitedMedium="Internet">
+          <Volume>12</Volume>
+          <PubDate><MedlineDate>2024 Jan-Feb</MedlineDate></PubDate>
+        </JournalIssue>
+        <Title>Frontiers in cell and developmental biology</Title>
+      </Journal>
+      <ArticleTitle>Ciliary proteome of the zebrafish retina.</ArticleTitle>
+      <ELocationID EIdType="pii" ValidYN="Y">1234567</ELocationID>
+      <AuthorList CompleteYN="Y">
+        <Author ValidYN="Y"><LastName>Lee</LastName><ForeName>Min</ForeName><Initials>M</Initials></Author>
+        <Author ValidYN="Y"><CollectiveName>Cilia Consortium</CollectiveName></Author>
+      </AuthorList>
+      <PublicationTypeList><PublicationType>Journal Article</PublicationType></PublicationTypeList>
+      <ArticleDate DateType="Electronic"><Year>2024</Year><Month>01</Month><Day>15</Day></ArticleDate>
+    </Article>
+    <MeshHeadingList>
+      <MeshHeading><DescriptorName>Zebrafish</DescriptorName></MeshHeading>
+    </MeshHeadingList>
+  </MedlineCitation>
+  <PubmedData>
+    <ArticleIdList><ArticleId IdType="pubmed">39000002</ArticleId></ArticleIdList>
+  </PubmedData>
+</PubmedArticle>
+
+<!-- Article 3: clinical trial, databank, no authors -->
+<PubmedArticle>
+  <MedlineCitation Status="In-Process" Owner="NLM">
+    <PMID Version="1">39000003</PMID>
+    <Article PubModel="Print">
+      <Journal>
+        <JournalIssue><PubDate><Year>2023</Year></PubDate></JournalIssue>
+        <ISOAbbreviation>J Cilia Res</ISOAbbreviation>
+      </Journal>
+      <ArticleTitle>A trial in polycystic kidney disease.</ArticleTitle>
+      <VernacularTitle>Un essai.</VernacularTitle>
+      <Abstract><AbstractText>Patients with ADPKD were treated.</AbstractText></Abstract>
+      <DataBankList CompleteYN="Y">
+        <DataBank><DataBankName>ClinicalTrials.gov</DataBankName>
+          <AccessionNumberList><AccessionNumber>NCT00000001</AccessionNumber></AccessionNumberList>
+        </DataBank>
+      </DataBankList>
+      <PublicationTypeList>
+        <PublicationType>Clinical Trial, Phase II</PublicationType>
+      </PublicationTypeList>
+    </Article>
+  </MedlineCitation>
+  <PubmedData><ArticleIdList><ArticleId IdType="pubmed">39000003</ArticleId></ArticleIdList></PubmedData>
+</PubmedArticle>
+</PubmedArticleSet>

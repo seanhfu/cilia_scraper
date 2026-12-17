@@ -1,0 +1,6 @@
+# Example custom query. Use it with:  cilia-scraper --start 2024/01/01 --query-file queries/example_ift.txt
+# Lines starting with # are ignored; the other lines are joined with spaces.
+# Test queries at https://pubmed.ncbi.nlm.nih.gov/ first. Don't add dates here; use --start/--end.
+("Cilia"[MeSH Terms] OR "primary cilium"[Title/Abstract] OR "primary cilia"[Title/Abstract])
+AND ("intraflagellar transport"[Title/Abstract] OR "IFT"[Title/Abstract])
+NOT "review"[Publication Type]

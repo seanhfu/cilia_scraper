@@ -1,0 +1,12 @@
+term,type
+Mice,Preclinical (Animal)
+Zebrafish,Preclinical (Animal)
+Rats,Preclinical (Animal)
+Xenopus,Preclinical (Animal)
+Drosophila,Preclinical (Animal)
+Caenorhabditis elegans,Preclinical (Animal)
+Chlamydomonas,Preclinical (Model Organism)
+Cell Line,In Vitro
+"Cells, Cultured",In Vitro
+Organoids,In Vitro
+Fibroblasts,In Vitro
