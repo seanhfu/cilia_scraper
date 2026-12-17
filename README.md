@@ -1,5 +1,7 @@
 # cilia_scraper
 
+[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fbiomedicines14020265-blue)](https://doi.org/10.3390/biomedicines14020265)
+
 Search PubMed for new research on **primary cilia** and get the results as a tidy Excel
 spreadsheet. Each article comes with links, authors, affiliations, MeSH terms, keyword tags,
 and (optionally) an AI-written summary, the gene/protein studied, and its effect on primary cilia.
@@ -231,6 +233,41 @@ ruff format .       # auto-format
 
 The tests use a sample PubMed XML file (`tests/fixtures/sample_records.xml`) and fake PubMed and
 OpenAI clients, so they make no network calls. GitHub Actions runs them on every push.
+
+## Citation
+
+If you use this tool in your research, please cite:
+
+> Fu SH, Park C, Shah NA, Limerick A, Powers EW, Mann CB, Hyun EM, Zhang Y, Brautigan DL, Hao S,
+> Abounader R, Fu Z. Use of Small-Molecule Inhibitors of CILK1 and AURKA as Cilia-Promoting Drugs to
+> Decelerate Medulloblastoma Cell Replication. *Biomedicines*. 2026;14(2):265.
+> doi: [10.3390/biomedicines14020265](https://doi.org/10.3390/biomedicines14020265).
+> PMID: [41751164](https://pubmed.ncbi.nlm.nih.gov/41751164/).
+> PMCID: [PMC12938322](https://pmc.ncbi.nlm.nih.gov/articles/PMC12938322/).
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{fu2026cilk1,
+  title   = {Use of Small-Molecule Inhibitors of {CILK1} and {AURKA} as Cilia-Promoting Drugs
+             to Decelerate Medulloblastoma Cell Replication},
+  author  = {Fu, Sean H. and Park, Chelsea and Shah, Niyathi A. and Limerick, Ana and
+             Powers, Ethan W. and Mann, Cassidy B. and Hyun, Emily M. and Zhang, Ying and
+             Brautigan, David L. and Hao, Sijie and Abounader, Roger and Fu, Zheng},
+  journal = {Biomedicines},
+  year    = {2026},
+  volume  = {14},
+  number  = {2},
+  pages   = {265},
+  doi     = {10.3390/biomedicines14020265}
+}
+```
+
+</details>
+
+GitHub's **"Cite this repository"** button (in the sidebar) gives the same citation, generated
+from [`CITATION.cff`](CITATION.cff).
 
 ## License
 
